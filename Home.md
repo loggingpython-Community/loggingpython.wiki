@@ -11,10 +11,10 @@ Welcome to the documentation for the `loggingpython` package. Here you will find
 - [API reference](https://github.com/loggingpython-Community/loggingpython/wiki/API-reference)
 
 ### Links to files
-- [Installation](installation.md)
-- [Usage](usage.md)
-- [Contribute](contributing.md)
-- [API reference](api_reference.md)
+- [Installation](https://github.com/loggingpython-Community/loggingpython/blob/master/Docs/installation.md)
+- [Usage](https://github.com/loggingpython-Community/loggingpython/blob/master/Docs/usage.md)
+- [Contribute](https://github.com/loggingpython-Community/loggingpython/blob/master/Docs/contributing.md)
+- [API reference](https://github.com/loggingpython-Community/loggingpython/blob/master/Docs/api_reference.md)
 
 ## Introduction
 
