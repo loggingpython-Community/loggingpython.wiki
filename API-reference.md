@@ -9,6 +9,7 @@ In this section you will find a detailed description of the API of `loggingpytho
 - `ConsoleHandler`: A handler for displaying logs in the console.
 - `JSONHandler`: A handler for writing logs in the json.
 - `SQLHandler`: A handler for writing logs in the database.
+- `CSVHandler`: A handler for writing logs in a csv file.
 
 ## Functions
 
