@@ -31,6 +31,10 @@ logger.addHandler(jsonhandler)
 # Creat a SQLHandler
 sqlhandler = lp.SQLHandler()
 logger.addHandler(sqlhandler)
+
+# Creat a CSVHandler
+csvhandler = lp.CSVHandler(logger.name)
+logger.addHandler(csvhandler)
 ```
 
 Now you can use the logger to generate different types of log messages:
